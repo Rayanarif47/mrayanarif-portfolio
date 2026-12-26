@@ -41,8 +41,8 @@ export const Contact = () => {
     },
     {
       label: "Phone",
-      value: "+92 325 618478",
-      href: "tel:+923256618478",
+      value: "+92 325 6168478",
+      href: "tel:+923256168478",
       icon: Phone,
       highlight: false,
     },

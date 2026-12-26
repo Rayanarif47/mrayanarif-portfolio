@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { FaWhatsapp } from "react-icons/fa";
 
 export const WhatsAppButton = () => {
-    const phoneNumber = "923256618478";
+    const phoneNumber = "923256168478";
     const message = "Hi Rayan, I'm interested in working with you!";
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 

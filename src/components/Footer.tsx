@@ -110,11 +110,11 @@ export const Footer = () => {
                 </div>
                 rayanarif390@gmail.com
               </a>
-              <a href="tel:+923256618478" className="flex items-center gap-2.5 text-text-muted hover:text-white transition-colors group text-xs">
+              <a href="tel:+923256168478" className="flex items-center gap-2.5 text-text-muted hover:text-white transition-colors group text-xs">
                 <div className="p-1.5 rounded-md bg-white/[0.04] border border-white/[0.07] group-hover:border-accent-mint/20 transition-all">
                   <Phone className="w-3.5 h-3.5 text-accent-mint" />
                 </div>
-                +92 325 618478
+                +92 325 6168478
               </a>
             </div>
 
